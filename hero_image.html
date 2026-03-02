@@ -38,10 +38,13 @@
       </picture> -->
     </section>
 
-    <div>
-      <p>1920 × 600</p>
-      <p>1280 × 800</p>
-      <p>1600 × 1000</p>
+    <div style="margin: 0 auto; width: fit-content">
+      <p>Hero image dimensions:</p>
+      <div>
+        <p>for desktop: <strong>1920 × 600</strong></p>
+        <p>for tablet: <strong>1280 × 800</strong></p>
+        <p>for mobile: <strong>1600 × 1000</strong></p>
+      </div>
     </div>
   </body>
 </html>
@@ -53,6 +56,11 @@
     box-sizing: border-box;
   }
 
+  div > p {
+    font-weight: 400;
+    color: grey;
+    line-height: normal;
+  }
   section {
     width: 100vw;
   }
